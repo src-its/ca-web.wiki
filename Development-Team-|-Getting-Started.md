@@ -1,8 +1,8 @@
-1. Create Git Account
+1. Create GitHub Account
 
-2. Join SRC-ITS
+2. Join SRC-ITS GitHub organization
 
-3. 
+2. Join 'ca-help' repository
 
 4. Download and Install VirtualBox for your computer
 
@@ -25,4 +25,9 @@ Before you can set up the 'ca-help' web application using VirtualBox, you'll nee
 
 6. Configure Ubuntu Desktop as a Server
 
-7. Install Django Framework
+7. Install packages in support of Django Framework
+
+8. Install Git
+
+9. Clone down 'ca-help' repository
+
