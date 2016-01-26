@@ -1,4 +1,10 @@
-1. Download and Install VirtualBox for your computer
+1. Create Git Account
+
+2. Join SRC-ITS
+
+3. 
+
+4. Download and Install VirtualBox for your computer
 
 Oracle VM VirtualBox is a hypervisor [a program that allows multiple operating systems (OS) to share a single hardware host, where each OS appears to have the host's processor, memory, and other resources] developed initially by Innotek GmbH, and acquired first by Sun Microsystems in 2008 and the Oracle in 2010.
 
@@ -7,7 +13,16 @@ VirtualBox may be installed on a number of host operating systems, including: Li
 [Installation instructions are available on the VirtualBox website.](https://www.virtualbox.org/manual/ch02.html) NOTE: When installing VirtualBox, ITS recommends that you also install the "Guest Additions" package of device drivers and system applications.
 
 
+5. Install Ubuntu Desktop Using Virtualbox
 
-2. Download Ubuntu ISO
+
+* Download Ubuntu Desktop ISO
 
 Before you can set up the 'ca-help' web application using VirtualBox, you'll need to download your OS installation media.
+
+
+* Deploy Virtual Instance of Ubuntu Desktop
+
+6. Configure Ubuntu Desktop as a Server
+
+7. Install Django Framework
