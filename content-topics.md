@@ -1,21 +1,29 @@
-
+When writing:
 - be articulate
 - synthesize information from multiple resources
-- follow the [Chicago Manual of Style](http://www.chicagomanualofstyle.org/tools_citationguide.html)
+- cite your sources following the [Chicago Manual of Style](http://www.chicagomanualofstyle.org/tools_citationguide.html)
+
+
 
 ---
+Example topics:
 
 
+*1. What is Git?*
 
+*2. What is the difference between Git and GitHub?*
 
-*1. What is a 'server'?* [disambiguation]
+*3. How to create a GitHub account?*
+
+*4. How to clone a Git repository hosted on GitHub?*
+
+*5. What is a 'server'?* [disambiguation]
 
 A web server is an information technology that processes requests via HTTP, the basic network protocol used to distribute information on the World Wide Web. The term can refer either to the entire computer system, an appliance, or specifically to the software that accepts and supervises the HTTP requests.
 
 Wikipedia. "Web server" [Last modified 27 January 2016, at 14:28.] **Wikimedia Foundation, Inc.** https://en.wikipedia.org/wiki/Web_server [Accessed 27 January, 2016]
 
-
-*2. What is needed to set up a web server?*
+*6. What is needed to set up a web server?*
 
 - self-hosting vs hosted servers
 - URLS and DNS
@@ -25,3 +33,4 @@ Wikipedia. "Web server" [Last modified 27 January 2016, at 14:28.] **Wikimedia F
 A web framework (WF) or web application framework (WAF) is a software framework that is designed to support the development of web applications including web services, web resources and web APIs. Web frameworks aim to alleviate the overhead associated with common activities performed in web development.
 
 Wikipedia. "Web framework" [Last modified 27 January 2016, at 11:53.] **Wikimedia Foundation, Inc.** https://en.wikipedia.org/wiki/Web_framework [Accessed 27 January, 2016]
+
