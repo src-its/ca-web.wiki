@@ -1,4 +1,5 @@
-When writing:
+Rules for composing help content articles:
+
 - be articulate
 - synthesize information from multiple resources
 - cite your sources following the [Chicago Manual of Style](http://www.chicagomanualofstyle.org/tools_citationguide.html)
@@ -6,6 +7,8 @@ When writing:
 
 
 ---
+
+
 Example topics:
 
 
@@ -23,7 +26,7 @@ A web server is an information technology that processes requests via HTTP, the 
 
 Wikipedia. "Web server" [Last modified 27 January 2016, at 14:28.] **Wikimedia Foundation, Inc.** https://en.wikipedia.org/wiki/Web_server [Accessed 27 January, 2016]
 
-6. What is needed to set up a web server?
+6. What is needed to set up a web server for hosting a website?
 
 - self-hosting vs hosted servers
 - URLS and DNS
