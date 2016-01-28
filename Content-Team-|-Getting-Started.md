@@ -12,13 +12,6 @@ Rules for composing help content articles:
 
 Example topics and associated articles are as follow:
 
-
-5. What is a 'server'? [disambiguation]
-
-A web server is an information technology that processes requests via HTTP, the basic network protocol used to distribute information on the World Wide Web. The term can refer either to the entire computer system, an appliance, or specifically to the software that accepts and supervises the HTTP requests. [1]
-
-[1]: Wikipedia. "Web server" [Last modified 27 January 2016, at 14:28.] **Wikimedia Foundation, Inc.** https://en.wikipedia.org/wiki/Web_server [Accessed 27 January, 2016]
-
 6. What is needed to set up a web server for hosting a website?
 
 - self-hosting vs hosted servers
@@ -27,9 +20,8 @@ A web server is an information technology that processes requests via HTTP, the 
 
 Web server software accepts and supervises the HTTP requests.
 
-Two of the most popular web server softwares today are Apache and nginx.
+Two popular web server software are Apache and nginx.
 
-A
 
 - web framework (WF) or web application framework
 
