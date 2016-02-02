@@ -1,8 +1,8 @@
-1. Create GitHub Account
+1. Create [GitHub](https://github.com/src-its/ca-web/blob/master/content/git-vs-github.md) Account
 
 2. Join SRC-ITS GitHub organization
 
-2. Join 'ca-help' repository
+2. Join 'ca-help' repository on GitHub 
 
 4. Download and [Install](https://www.virtualbox.org/manual/ch02.html) [VirtualBox](https://github.com/src-its/ca-web/blob/master/content/VirtualBox_about.md) for your computer.
 
@@ -12,6 +12,6 @@
 
 7. [Install packages in support of Django Framework](https://github.com/src-its/ca-web/blob/master/content/django_install.md)
 
-8. Install and [configure](https://github.com/src-its/ca-web/blob/master/content/git_ssh-setup.md) Git
+8. Install and [configure](https://github.com/src-its/ca-web/blob/master/content/git_ssh-setup.md) [Git](https://github.com/src-its/ca-web/blob/master/content/git_about.md)
 
-9. Clone down 'ca-help' repository
+9. [Clone down 'ca-help' repository](https://github.com/src-its/ca-web/blob/master/content/cloning-git-repositories.md)
