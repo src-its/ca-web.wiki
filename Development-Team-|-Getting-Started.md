@@ -8,10 +8,10 @@
 
 5. [Install Ubuntu Desktop Using VirtualBox](https://github.com/src-its/ca-web/blob/master/content/virtual-ubuntu.md).
 
-6. Configure Ubuntu Desktop as a Server
+6. [Configure Ubuntu Server](https://github.com/src-its/ca-web/blob/master/content/configure-ubuntu-server.md)
 
-7. Install packages in support of Django Framework
+7. [Install packages in support of Django Framework](https://github.com/src-its/ca-web/blob/master/content/django_install.md)
 
-8. Install Git
+8. Install and [configure](https://github.com/src-its/ca-web/blob/master/content/git_ssh-setup.md) Git
 
 9. Clone down 'ca-help' repository
