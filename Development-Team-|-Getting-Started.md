@@ -6,7 +6,7 @@
 
 4. Download and [Install](https://www.virtualbox.org/manual/ch02.html) [VirtualBox](https://github.com/src-its/ca-web/blob/master/content/VirtualBox_about.md) for your computer.
 
-5. [Install Ubuntu Desktop Using VirtualBox](https://github.com/src-its/ca-web/blob/master/content/virtual-ubuntu.md).
+5. [Install Ubuntu **_Server_** Using VirtualBox](https://github.com/src-its/ca-web/blob/master/content/virtual-ubuntu.md).
 
 6. [Configure Ubuntu Server](https://github.com/src-its/ca-web/blob/master/content/configure-ubuntu-server.md)
 
