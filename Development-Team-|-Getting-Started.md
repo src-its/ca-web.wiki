@@ -1,12 +1,12 @@
 1. Create [GitHub](https://github.com/src-its/ca-web/blob/master/content/git-vs-github.md) Account
 
-2. Join SRC-ITS GitHub organization
+2. Join [SRC-ITS](https://github.com/src-its) GitHub organization
 
-2. Join 'ca-help' repository on GitHub 
+2. Join ['ca-web'](https://github.com/src-its/ca-web) repository on GitHub 
 
-4. Download and [Install](https://www.virtualbox.org/manual/ch02.html) [VirtualBox](https://github.com/src-its/ca-web/blob/master/content/VirtualBox_about.md) for your computer.
+4. Download and [install VirtualBox](https://www.virtualbox.org/manual/ch02.html) for your computer.
 
-5. [Install Ubuntu **_Server_** Using VirtualBox](https://github.com/src-its/ca-web/blob/master/content/virtual-ubuntu.md).
+5. [Install **Ubuntu Server** Using VirtualBox](https://github.com/src-its/ca-web/blob/master/content/virtual-ubuntu.md).
 
 6. [Configure Ubuntu Server](https://github.com/src-its/ca-web/blob/master/content/configure-ubuntu-server.md)
 
