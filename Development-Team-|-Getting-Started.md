@@ -1,4 +1,4 @@
-1. Create a [GitHub](/content/git-vs-github.md) Account
+1. Create a [GitHub](https://github.com/src-its/ca-web/blob/master/content/git-vs-github.md) Account
 
 2. [Add your ssh keys to your GitHub account.](https://github.com/src-its/ca-web/blob/master/content/git_ssh-setup.md)
 
@@ -8,9 +8,9 @@
 
 4. Download and [install VirtualBox](https://www.virtualbox.org/manual/ch02.html) for your computer.
 
-5. [Install **Ubuntu Desktop** Using VirtualBox](/content/virtualbox_ubuntu-deployment.md).
+5. [Install **Ubuntu Desktop** Using VirtualBox](https://github.com/src-its/ca-web/blob/master/content/virtualbox_ubuntu-deployment.md).
 
-7. [Prepare your Linux environment for our build of the Django Framework](/content/django_install-ubuntu.md)
+7. [Prepare your Linux environment for our build of the Django Framework](https://github.com/src-its/ca-web/blob/master/content/django_install-ubuntu.md)
 
 8. [Deploy our Django project.](https://github.com/src-its/ca-web/blob/master/content/django_project-initialization.md)
 
